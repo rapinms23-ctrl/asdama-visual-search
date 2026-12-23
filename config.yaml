@@ -1,0 +1,37 @@
+paths:
+  catalog_csv: data/catalog.csv
+  catalog_images_dir: data/images
+  catalog_cutouts_dir: data/images_cutout
+  index_dir: data/index
+  queries_manifest: data/queries/manifest.csv
+  queries_dir: data/queries
+  eval_report_json: data/eval_report.json
+models:
+  device: auto
+  use_fp16: true
+  batch_size: 24
+  encoders:
+  - name: siglip
+    model_id: google/siglip-so400m-patch14-384
+    weight: 0.8
+  - name: dinov2
+    model_id: facebook/dinov2-large
+    weight: 0.2
+search:
+  card_agg_alpha: 1.0
+  cutout_index_weight: 0.8
+  query_tta_mode: rot_crop
+  query_hflip_tta: true
+  max_candidates: 3
+  thresholds:
+    t_low: 0.6408
+    t_high: 0.7459
+    m_clear: 0.02
+    m_dominant: 0.14
+    t_certain: 0.84
+    t_margin_low: 0.52
+    m_rescue: 0.04
+    ambiguous_delta: 0.1
+web:
+  host: 127.0.0.1
+  port: 8000

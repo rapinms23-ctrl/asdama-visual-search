@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASDAMA — Поиск игрушки по фото</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">A3D</div>
+        <div>
+          <h1>Поиск игрушки ASDAMA по фото</h1>
+          <p id="meta-line" class="subtitle">Загрузка информации об индексе...</p>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="search">Поиск</button>
+        <button class="tab" data-tab="catalog">Каталог</button>
+        <button class="tab" data-tab="metrics">Метрики</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tab-search" class="tab-panel active">
+        <div class="search-grid">
+          <div class="card upload-card">
+            <h2>Загрузить фотографию</h2>
+            <p class="hint">Подойдёт живое фото из отзыва, с телефона или скриншот через <strong>Ctrl+V</strong>. Фото в базу не добавляется.</p>
+
+            <label id="drop-zone" class="drop-zone">
+              <input id="file-input" type="file" accept="image/*" hidden />
+              <div id="drop-empty" class="drop-empty">
+                <div class="drop-icon">+</div>
+                <strong>Перетащите фото или нажмите Ctrl+V</strong>
+                <span>или нажмите здесь, чтобы выбрать файл (JPG, PNG, WEBP)</span>
+              </div>
+              <img id="query-preview" class="query-preview hidden" alt="Загруженное фото" />
+            </label>
+
+            <div class="upload-actions">
+              <button id="btn-search" class="btn primary" disabled>Найти в каталоге</button>
+              <button id="btn-clear" class="btn ghost hidden">Очистить</button>
+            </div>
+          </div>
+
+          <div class="card result-card">
+            <div class="result-header">
+              <h2>Результат поиска</h2>
+              <span id="latency-badge" class="pill hidden"></span>
+            </div>
+
+            <div id="result-empty" class="empty-state">
+              <p>Загрузите фото игрушки или выберите один из тестовых примеров из отзывов ниже.</p>
+            </div>
+
+            <div id="result-loading" class="loading-state hidden">
+              <div class="spinner"></div>
+              <p>Извлекаем визуальные признаки и ищем совпадения...</p>
+            </div>
+
+            <div id="result-content" class="hidden"></div>
+          </div>
+        </div>
+
+        <section id="samples-section" class="card samples-card hidden">
+          <div class="samples-head">
+            <div>
+              <h2>Тестовые фото из отзывов Wildberries</h2>
+              <p class="hint">Нажмите на любое фото для быстрой проверки. Эти изображения хранятся отдельно и не входят в индекс.</p>
+            </div>
+            <div class="filter-pills">
+              <button class="pill-btn active" data-sample-filter="all">Все</button>
+              <button class="pill-btn" data-sample-filter="in_db">Есть в базе</button>
+              <button class="pill-btn" data-sample-filter="out_of_db">Нет в базе</button>
+            </div>
+          </div>
+          <div id="samples-grid" class="samples-grid"></div>
+        </section>
+      </section>
+
+      <section id="tab-catalog" class="tab-panel">
+        <div class="card">
+          <div class="catalog-head">
+            <div>
+              <h2>Тестовая база карточек</h2>
+              <p id="catalog-count" class="hint">—</p>
+            </div>
+            <input id="catalog-search" type="search" class="text-input" placeholder="Фильтр по названию или артикулу..." />
+          </div>
+          <div id="catalog-grid" class="catalog-grid"></div>
+        </div>
+      </section>
+
+      <section id="tab-metrics" class="tab-panel">
+        <div class="card" id="metrics-container">
+          <h2>Качество на тестовых фото из отзывов</h2>
+          <p class="hint">Загрузка отчёта...</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

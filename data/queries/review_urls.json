@@ -1,0 +1,39 @@
+{
+  "in_db": [
+    {"nm_id":"1084240307","photo_url":"https://mns-feedback-uuid-05-cdn-03.geobasket.net/ef4481a3-0ad5-4ecf-a362-683ba137140d/fs.webp","note":"box_only: closed shipping box with label, toy not visible (Тамара 3 дек)"},
+    {"nm_id":"1084240307","photo_url":"https://mns-feedback-uuid-06-cdn-04.geobasket.net/93f385ec-9316-4315-a3a9-f0e1c61ce198/fs.webp","note":"Нелли 7 окт"},
+    {"nm_id":"851542457","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/ee4189e2-9744-4af3-9fb5-95fb075fb968/fs.webp","note":"Екатерина 22 апр"},
+    {"nm_id":"851542457","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/745439e3-d3e7-446f-8862-d0243ac146b3/fs.webp","note":"Екатерина 22 апр"},
+    {"nm_id":"837889163","photo_url":"https://mns-feedback-uuid-02-cdn-03.geobasket.net/3f2f3605-886a-4dc0-99de-44d1695ad8e9/fs.webp","note":"Марина 16 окт"},
+    {"nm_id":"837889163","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/1bfd5632-b4b8-4365-ada9-5d35b46a3844/fs.webp","note":"Дмитрий 7 окт"},
+    {"nm_id":"574368253","photo_url":"https://mns-feedback-uuid-05-cdn-03.geobasket.net/c5f93183-e15b-4574-90d3-0f8bf567c7f3/fs.webp","note":"Олеся 18 дек"},
+    {"nm_id":"574368253","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/e08b223c-8a2a-4f14-976a-17eedd547d2b/fs.webp","note":"rotated 90deg dark photo with 3 cars (Анастасия 27 ноя)"},
+    {"nm_id":"961350601","photo_url":"https://mns-feedback-uuid-02-cdn-03.geobasket.net/e94f60be-1bd7-4897-8348-44828a14b292/fs.webp","note":"Оксана 24 ноя"},
+    {"nm_id":"961350601","photo_url":"https://mns-feedback-uuid-01-cdn-02.geobasket.net/6c2f264e-93b5-43ff-854e-828574dd7fe3/fs.webp","note":"Сусанна 19 ноя"},
+    {"nm_id":"1241395435","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/8a8363d4-0dcb-4417-a81f-49711f9651ae/fs.webp","note":"Татьяна 6 дек"},
+    {"nm_id":"1241395435","photo_url":"https://mns-feedback-uuid-02-cdn-03.geobasket.net/e5e53fb2-255d-4b2c-a0fd-1e3a54f7a709/fs.webp","note":"Анастасия 9 ноя"},
+    {"nm_id":"866361397","photo_url":"https://feedback-05.wbbasket.ru/f3426142-c637-4103-96db-ad4f861dbd2e/fs.webp","note":"Анастасия 2 дек"},
+    {"nm_id":"866361397","photo_url":"https://feedback-04.wbbasket.ru/382e5165-a54f-4466-aad9-d2c8fcf574dc/fs.webp","note":"Анастасия 29 июл"},
+    {"nm_id":"995683291","photo_url":"https://mns-feedback-uuid-05-cdn-03.geobasket.net/520601a8-9966-4532-9538-a784150fdf21/fs.webp","note":"Татьяна 5 авг"},
+    {"nm_id":"995683291","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/ee0afa15-ea69-4825-aced-a0487db37eec/fs.webp","note":"Татьяна 5 авг (2)"},
+    {"nm_id":"785917242","photo_url":"https://mns-feedback-uuid-06-cdn-04.geobasket.net/97dcba21-2a70-4694-81aa-d0718a3f9b89/fs.webp","note":"Ирина 26 окт"},
+    {"nm_id":"785917242","photo_url":"https://mns-feedback-uuid-01-cdn-02.geobasket.net/f0d05f41-bc1a-4574-b7d1-5be648371342/fs.webp","note":"Галина 24 авг"},
+    {"nm_id":"1110220327","photo_url":"https://mns-feedback-uuid-05-cdn-03.geobasket.net/e5c8d22c-0af2-446c-a7a2-224cba58bac2/fs.webp","note":"Скебоб 20 дек"},
+    {"nm_id":"529732926","photo_url":"https://mns-feedback-uuid-03-cdn-04.geobasket.net/31e8c508-57f1-4e71-a424-547a592f7794/fs.webp","note":"Мария"},
+    {"nm_id":"529732926","photo_url":"https://mns-feedback-uuid-05-cdn-03.geobasket.net/e3b763b9-f174-4187-9c4f-9edddf249ede/fs.webp","note":"Надежда Калугина 11 мая"},
+    {"nm_id":"583965791","photo_url":"https://mns-feedback-uuid-05-cdn-03.geobasket.net/ad6255ea-4fad-4da5-9653-1e111ef6ce25/fs.webp","note":"Прокопий 28 июн"},
+    {"nm_id":"583965791","photo_url":"https://mns-feedback-uuid-06-cdn-04.geobasket.net/7291c061-f624-4f9d-885f-18d4b211c9e2/fs.webp","note":"Андрей 26 мар"}
+  ],
+  "out_of_db": [
+    {"nm_id":"903990779","photo_url":"https://mns-feedback-uuid-01-cdn-02.geobasket.net/be1612f7-1d9d-43de-9114-d1c6b9112d21/fs.webp","note":"губозакаточная машинка (Евгения 13 июн)"},
+    {"nm_id":"903990779","photo_url":"https://mns-feedback-uuid-06-cdn-04.geobasket.net/c9d3deef-7c5d-406a-a5c6-8229b71b54bf/fs.webp","note":"губозакаточная машинка (Евгения 13 июн 2)"},
+    {"nm_id":"1221179614","photo_url":"https://mns-feedback-uuid-02-cdn-03.geobasket.net/0ded69b4-4102-440c-ac78-29c5344e5b97/fs.webp","note":"перехватчик торнадо dorothy (Антонина 12 ноя)"},
+    {"nm_id":"1221179614","photo_url":"https://mns-feedback-uuid-06-cdn-04.geobasket.net/a7dd0a2c-c34d-42b1-a497-6bf3d843c332/fs.webp","note":"перехватчик торнадо dorothy (Покупатель 12 авг)"},
+    {"nm_id":"1331876395","photo_url":"https://mns-feedback-uuid-02-cdn-03.geobasket.net/7e57abb0-7d7f-4063-841a-84b682b95299/fs.webp","note":"история игрушек базлайтер (Юлия Гурлова 24 окт)"},
+    {"nm_id":"1221177570","photo_url":"https://feedback-03.wbbasket.ru/1c056147-5c9f-46f0-8bc1-6dac49764bef/fs.webp","note":"tiv 2 era красный (Глеб 26 июл)"},
+    {"nm_id":"1221177570","photo_url":"https://feedback-02.wbbasket.ru/c84a137f-df3c-4f26-a910-0ac5279bc2d0/fs.webp","note":"tiv 2 era красный (Глеб 26 июл 2)"},
+    {"nm_id":"1331872596","photo_url":"https://feedback-06.wbbasket.ru/e15969de-7015-4969-84e7-54cf3e5e0b81/fs.webp","note":"история игрушек инопланетянин (Ирина 16 дек)"},
+    {"nm_id":"1483093100","photo_url":"https://mns-feedback-uuid-06-cdn-04.geobasket.net/a9a2a0ae-f3d5-4f3f-965b-06b52383298c/fs.webp","note":"Токийский Гуль Канеки Кен (Ирина 15 дек)"},
+    {"nm_id":"1483093100","photo_url":"https://mns-feedback-uuid-02-cdn-03.geobasket.net/f216d0d8-0c0c-44c2-aebf-c78238195939/fs.webp","note":"Токийский Гуль Канеки Кен (Ирина 15 дек 2)"}
+  ]
+}

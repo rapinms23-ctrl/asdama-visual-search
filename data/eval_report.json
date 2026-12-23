@@ -1,0 +1,564 @@
+{
+  "thresholds": {
+    "t_low": 0.6408,
+    "t_high": 0.7459,
+    "m_clear": 0.02,
+    "m_dominant": 0.14,
+    "t_certain": 0.84,
+    "t_margin_low": 0.52,
+    "m_rescue": 0.04,
+    "ambiguous_delta": 0.1
+  },
+  "summary": {
+    "total_queries": 33,
+    "in_db_total": 23,
+    "in_db_top1_raw_acc": 0.8261,
+    "in_db_top3_raw_acc": 0.9565,
+    "in_db_exact_found": 13,
+    "in_db_ambiguous_with_true": 8,
+    "in_db_wrong_found": 1,
+    "in_db_missed_not_found": 1,
+    "out_db_total": 10,
+    "out_db_correct_not_found": 7,
+    "out_db_ambiguous": 3,
+    "out_db_false_found": 0,
+    "strict_acc": 0.6061,
+    "safe_or_ambiguous_rate": 0.8485,
+    "objective": 0.697
+  },
+  "details": [
+    {
+      "filename": "in_db/1084240307_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "1084240307",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "866361397",
+        "1244736357",
+        "1110736091"
+      ],
+      "top1_nm_id": "866361397",
+      "top1_title": "ASDAMA 3D/титаник и айсберг набор",
+      "top1_score": 0.4559,
+      "margin": 0.0137,
+      "outcome": "false_reject",
+      "notes": "box_only: closed shipping box with label, toy not visible (Тамара 3 дек)"
+    },
+    {
+      "filename": "in_db/1084240307_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "1084240307",
+      "pred_status": "found",
+      "pred_ids": [
+        "1084240307"
+      ],
+      "top1_nm_id": "1084240307",
+      "top1_title": "ASDAMA 3D/черемша мем игрушка 3д",
+      "top1_score": 0.8777,
+      "margin": 0.365,
+      "outcome": "exact_hit",
+      "notes": "Нелли 7 окт"
+    },
+    {
+      "filename": "in_db/851542457_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "851542457",
+      "pred_status": "found",
+      "pred_ids": [
+        "851542457"
+      ],
+      "top1_nm_id": "851542457",
+      "top1_title": "ASDAMA 3D/машинный телеграф титаник",
+      "top1_score": 0.7225,
+      "margin": 0.2515,
+      "outcome": "exact_hit",
+      "notes": "Екатерина 22 апр"
+    },
+    {
+      "filename": "in_db/851542457_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "851542457",
+      "pred_status": "found",
+      "pred_ids": [
+        "851542457"
+      ],
+      "top1_nm_id": "851542457",
+      "top1_title": "ASDAMA 3D/машинный телеграф титаник",
+      "top1_score": 0.7278,
+      "margin": 0.2312,
+      "outcome": "exact_hit",
+      "notes": "Екатерина 22 апр"
+    },
+    {
+      "filename": "in_db/837889163_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "837889163",
+      "pred_status": "found",
+      "pred_ids": [
+        "837889163"
+      ],
+      "top1_nm_id": "837889163",
+      "top1_title": "ASDAMA 3D/Гугу Гага игрушка подвижная",
+      "top1_score": 0.7852,
+      "margin": 0.0936,
+      "outcome": "exact_hit",
+      "notes": "Марина 16 окт"
+    },
+    {
+      "filename": "in_db/837889163_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "837889163",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "837889163",
+        "931149126"
+      ],
+      "top1_nm_id": "837889163",
+      "top1_title": "ASDAMA 3D/Гугу Гага игрушка подвижная",
+      "top1_score": 0.708,
+      "margin": 0.0469,
+      "outcome": "ambiguous_hit",
+      "notes": "Дмитрий 7 окт"
+    },
+    {
+      "filename": "in_db/574368253_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "574368253",
+      "pred_status": "found",
+      "pred_ids": [
+        "574368253"
+      ],
+      "top1_nm_id": "574368253",
+      "top1_title": "ASDAMA 3D/чаэс макет цветной",
+      "top1_score": 0.8395,
+      "margin": 0.039,
+      "outcome": "exact_hit",
+      "notes": "Олеся 18 дек"
+    },
+    {
+      "filename": "in_db/574368253_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "574368253",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "574368253",
+        "585206163"
+      ],
+      "top1_nm_id": "574368253",
+      "top1_title": "ASDAMA 3D/чаэс макет цветной",
+      "top1_score": 0.6423,
+      "margin": 0.0178,
+      "outcome": "ambiguous_hit",
+      "notes": "rotated 90deg dark photo with 3 cars (Анастасия 27 ноя)"
+    },
+    {
+      "filename": "in_db/961350601_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "961350601",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "961350601",
+        "983103493",
+        "983103490"
+      ],
+      "top1_nm_id": "961350601",
+      "top1_title": "ASDAMA 3D/Сиреноголовый игрушка подвижная siren head",
+      "top1_score": 0.7923,
+      "margin": 0.0016,
+      "outcome": "ambiguous_hit",
+      "notes": "Оксана 24 ноя"
+    },
+    {
+      "filename": "in_db/961350601_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "961350601",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "983103493",
+        "961350601",
+        "983103490"
+      ],
+      "top1_nm_id": "983103493",
+      "top1_title": "ASDAMA 3D/Сиреноголовый игрушка подвижная siren head 9",
+      "top1_score": 0.7836,
+      "margin": 0.0062,
+      "outcome": "ambiguous_hit",
+      "notes": "Сусанна 19 ноя"
+    },
+    {
+      "filename": "in_db/1241395435_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "1241395435",
+      "pred_status": "found",
+      "pred_ids": [
+        "1261895253"
+      ],
+      "top1_nm_id": "1261895253",
+      "top1_title": "ASDAMA 3D/верити игрушка minecraft thatmob набор",
+      "top1_score": 0.8041,
+      "margin": 0.0559,
+      "outcome": "wrong_exact",
+      "notes": "Татьяна 6 дек"
+    },
+    {
+      "filename": "in_db/1241395435_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "1241395435",
+      "pred_status": "found",
+      "pred_ids": [
+        "1241395435"
+      ],
+      "top1_nm_id": "1241395435",
+      "top1_title": "ASDAMA 3D/верити игрушка minecraft thatmob",
+      "top1_score": 0.8127,
+      "margin": 0.087,
+      "outcome": "exact_hit",
+      "notes": "Анастасия 9 ноя"
+    },
+    {
+      "filename": "in_db/866361397_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "866361397",
+      "pred_status": "found",
+      "pred_ids": [
+        "866361397"
+      ],
+      "top1_nm_id": "866361397",
+      "top1_title": "ASDAMA 3D/титаник и айсберг набор",
+      "top1_score": 0.7836,
+      "margin": 0.3077,
+      "outcome": "exact_hit",
+      "notes": "Анастасия 2 дек"
+    },
+    {
+      "filename": "in_db/866361397_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "866361397",
+      "pred_status": "found",
+      "pred_ids": [
+        "866361397"
+      ],
+      "top1_nm_id": "866361397",
+      "top1_title": "ASDAMA 3D/титаник и айсберг набор",
+      "top1_score": 0.8116,
+      "margin": 0.3285,
+      "outcome": "exact_hit",
+      "notes": "Анастасия 29 июл"
+    },
+    {
+      "filename": "in_db/995683291_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "995683291",
+      "pred_status": "found",
+      "pred_ids": [
+        "995683291"
+      ],
+      "top1_nm_id": "995683291",
+      "top1_title": "ASDAMA 3D/Чернобыль игрушки кнопка аз 5",
+      "top1_score": 0.79,
+      "margin": 0.3252,
+      "outcome": "exact_hit",
+      "notes": "Татьяна 5 авг"
+    },
+    {
+      "filename": "in_db/995683291_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "995683291",
+      "pred_status": "found",
+      "pred_ids": [
+        "995683291"
+      ],
+      "top1_nm_id": "995683291",
+      "top1_title": "ASDAMA 3D/Чернобыль игрушки кнопка аз 5",
+      "top1_score": 0.7841,
+      "margin": 0.3208,
+      "outcome": "exact_hit",
+      "notes": "Татьяна 5 авг (2)"
+    },
+    {
+      "filename": "in_db/785917242_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "785917242",
+      "pred_status": "found",
+      "pred_ids": [
+        "785917242"
+      ],
+      "top1_nm_id": "785917242",
+      "top1_title": "ASDAMA 3D/спрингтрап игрушка фнаф фигурка",
+      "top1_score": 0.763,
+      "margin": 0.1677,
+      "outcome": "exact_hit",
+      "notes": "Ирина 26 окт"
+    },
+    {
+      "filename": "in_db/785917242_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "785917242",
+      "pred_status": "found",
+      "pred_ids": [
+        "785917242"
+      ],
+      "top1_nm_id": "785917242",
+      "top1_title": "ASDAMA 3D/спрингтрап игрушка фнаф фигурка",
+      "top1_score": 0.8088,
+      "margin": 0.1692,
+      "outcome": "exact_hit",
+      "notes": "Галина 24 авг"
+    },
+    {
+      "filename": "in_db/1110220327_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "1110220327",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "1110220327",
+        "1110234884"
+      ],
+      "top1_nm_id": "1110220327",
+      "top1_title": "ASDAMA 3D/tiv 2 перехватчик торнадо с деплоем",
+      "top1_score": 0.7265,
+      "margin": 0.0656,
+      "outcome": "ambiguous_hit",
+      "notes": "Скебоб 20 дек"
+    },
+    {
+      "filename": "in_db/529732926_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "529732926",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "529732926",
+        "562576061"
+      ],
+      "top1_nm_id": "529732926",
+      "top1_title": "ASDAMA 3D/Укради браинрот админ лаки блок брейнрот",
+      "top1_score": 0.6672,
+      "margin": 0.0993,
+      "outcome": "ambiguous_hit",
+      "notes": "Мария"
+    },
+    {
+      "filename": "in_db/529732926_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "529732926",
+      "pred_status": "found",
+      "pred_ids": [
+        "529732926"
+      ],
+      "top1_nm_id": "529732926",
+      "top1_title": "ASDAMA 3D/Укради браинрот админ лаки блок брейнрот",
+      "top1_score": 0.7956,
+      "margin": 0.1516,
+      "outcome": "exact_hit",
+      "notes": "Надежда Калугина 11 мая"
+    },
+    {
+      "filename": "in_db/583965791_1.jpg",
+      "split": "in_db",
+      "expected_nm_id": "583965791",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "583965791",
+        "574368253"
+      ],
+      "top1_nm_id": "583965791",
+      "top1_title": "ASDAMA 3D/Чернобыль макет саркофаг",
+      "top1_score": 0.5476,
+      "margin": 0.046,
+      "outcome": "ambiguous_hit",
+      "notes": "Прокопий 28 июн"
+    },
+    {
+      "filename": "in_db/583965791_2.jpg",
+      "split": "in_db",
+      "expected_nm_id": "583965791",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "574368253",
+        "583965791",
+        "585206163"
+      ],
+      "top1_nm_id": "574368253",
+      "top1_title": "ASDAMA 3D/чаэс макет цветной",
+      "top1_score": 0.7003,
+      "margin": 0.0014,
+      "outcome": "ambiguous_hit",
+      "notes": "Андрей 26 мар"
+    },
+    {
+      "filename": "out_of_db/903990779_1.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "1215798991",
+        "1215802867",
+        "1110736091"
+      ],
+      "top1_nm_id": "1215798991",
+      "top1_title": "ASDAMA 3D/meccha chameleon игрушка поза согнувшись",
+      "top1_score": 0.4487,
+      "margin": 0.0087,
+      "outcome": "correct_reject",
+      "notes": "губозакаточная машинка (Евгения 13 июн)"
+    },
+    {
+      "filename": "out_of_db/903990779_2.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "1215798991",
+        "1215802867",
+        "734351117"
+      ],
+      "top1_nm_id": "1215798991",
+      "top1_title": "ASDAMA 3D/meccha chameleon игрушка поза согнувшись",
+      "top1_score": 0.4319,
+      "margin": 0.0054,
+      "outcome": "correct_reject",
+      "notes": "губозакаточная машинка (Евгения 13 июн 2)"
+    },
+    {
+      "filename": "out_of_db/1221179614_1.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "1110220327",
+        "1110234884"
+      ],
+      "top1_nm_id": "1110220327",
+      "top1_title": "ASDAMA 3D/tiv 2 перехватчик торнадо с деплоем",
+      "top1_score": 0.6679,
+      "margin": 0.0688,
+      "outcome": "ambiguous_out_of_db",
+      "notes": "перехватчик торнадо dorothy (Антонина 12 ноя)"
+    },
+    {
+      "filename": "out_of_db/1221179614_2.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "1110220327",
+        "1110234884"
+      ],
+      "top1_nm_id": "1110220327",
+      "top1_title": "ASDAMA 3D/tiv 2 перехватчик торнадо с деплоем",
+      "top1_score": 0.6516,
+      "margin": 0.065,
+      "outcome": "ambiguous_out_of_db",
+      "notes": "перехватчик торнадо dorothy (Покупатель 12 авг)"
+    },
+    {
+      "filename": "out_of_db/1331876395_1.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "1263910814",
+        "2525083938",
+        "1263910817"
+      ],
+      "top1_nm_id": "1263910814",
+      "top1_title": "ASDAMA 3D/неуязвимый т13 фигурка император марк набор",
+      "top1_score": 0.6319,
+      "margin": 0.0034,
+      "outcome": "correct_reject",
+      "notes": "история игрушек базлайтер (Юлия Гурлова 24 окт)"
+    },
+    {
+      "filename": "out_of_db/1221177570_1.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "ambiguous",
+      "pred_ids": [
+        "1110220327",
+        "1110234884"
+      ],
+      "top1_nm_id": "1110220327",
+      "top1_title": "ASDAMA 3D/tiv 2 перехватчик торнадо с деплоем",
+      "top1_score": 0.7406,
+      "margin": 0.1288,
+      "outcome": "ambiguous_out_of_db",
+      "notes": "tiv 2 era красный (Глеб 26 июл)"
+    },
+    {
+      "filename": "out_of_db/1221177570_2.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "1244736357",
+        "1110220327",
+        "825774546"
+      ],
+      "top1_nm_id": "1244736357",
+      "top1_title": "ASDAMA 3D/Пабг pubg фигурка 3д",
+      "top1_score": 0.5133,
+      "margin": 0.0076,
+      "outcome": "correct_reject",
+      "notes": "tiv 2 era красный (Глеб 26 июл 2)"
+    },
+    {
+      "filename": "out_of_db/1331872596_1.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "1046283153",
+        "1046529294",
+        "1046535528"
+      ],
+      "top1_nm_id": "1046283153",
+      "top1_title": "ASDAMA 3D/История игрушек фигурки форки",
+      "top1_score": 0.5872,
+      "margin": 0.0122,
+      "outcome": "correct_reject",
+      "notes": "история игрушек инопланетянин (Ирина 16 дек)"
+    },
+    {
+      "filename": "out_of_db/1483093100_1.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "867345064",
+        "1244736357",
+        "1190619141"
+      ],
+      "top1_nm_id": "867345064",
+      "top1_title": "ASDAMA 3D/Scp 3008 игрушка Scp foundation",
+      "top1_score": 0.5979,
+      "margin": 0.0039,
+      "outcome": "correct_reject",
+      "notes": "Токийский Гуль Канеки Кен (Ирина 15 дек)"
+    },
+    {
+      "filename": "out_of_db/1483093100_2.jpg",
+      "split": "out_of_db",
+      "expected_nm_id": "",
+      "pred_status": "not_found",
+      "pred_ids": [
+        "1244736357",
+        "867345064",
+        "1110127116"
+      ],
+      "top1_nm_id": "1244736357",
+      "top1_title": "ASDAMA 3D/Пабг pubg фигурка 3д",
+      "top1_score": 0.626,
+      "margin": 0.0101,
+      "outcome": "correct_reject",
+      "notes": "Токийский Гуль Канеки Кен (Ирина 15 дек 2)"
+    }
+  ],
+  "score_stats": {
+    "in_db_min": 0.4559,
+    "in_db_median": 0.7836,
+    "in_db_max": 0.8777,
+    "out_db_min": 0.4319,
+    "out_db_median": 0.612,
+    "out_db_max": 0.7406
+  }
+}
